@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Riad Hasan</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Riad Hasan</a>
+            <div class="nav-toggle" id="navToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Projects Hero -->
+    <section class="projects-hero">
+        <div class="container">
+            <h1 class="projects-title">My Projects</h1>
+            <p class="projects-subtitle">A showcase of my recent work and creative solutions</p>
+        </div>
+    </section>
+
+    <!-- Project Filters -->
+    <section class="project-filters">
+        <div class="container">
+            <div class="filter-buttons" id="filterButtons">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="design">UI/UX Design</button>
+                <button class="filter-btn" data-filter="responsive">Responsive</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="projects-grid-section">
+        <div class="container">
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Project 1 -->
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="img/e-commerce.png" alt="E-Commerce Platform">
+                        <div class="project-overlay">
+                            <a href="#" class="view-project">View Details</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Web Development</span>
+                        <h3 class="project-title">E-Commerce Platform</h3>
+                        <p class="project-description">
+                            A fully responsive e-commerce website with shopping cart, product filtering, and secure checkout.
+                        </p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-category="design">
+                    <div class="project-image">
+                        <img src="img/Travel App UI.png" alt="Travel App UI">
+                        <div class="project-overlay">
+                            <a href="#" class="view-project">View Details</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">UI/UX Design</span>
+                        <h3 class="project-title">Travel App UI</h3>
+                        <p class="project-description">
+                            Modern mobile app design for travel planning with intuitive user interface and seamless experience.
+                        </p>
+                        <div class="project-tech">
+                            <span>Figma</span>
+                            <span>Adobe XD</span>
+                            <span>Prototyping</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" data-category="responsive">
+                    <div class="project-image">
+                        <img src="img/Portfolio Website.png" alt="Portfolio Website">
+                        <div class="project-overlay">
+                            <a href="#" class="view-project">View Details</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Responsive</span>
+                        <h3 class="project-title">Portfolio Website</h3>
+                        <p class="project-description">
+                            Responsive portfolio website with modern design, smooth animations, and optimal performance.
+                        </p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="img/Task Management App.png" alt="Task Management App">
+                        <div class="project-overlay">
+                            <a href="#" class="view-project">View Details</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Web Development</span>
+                        <h3 class="project-title">Task Management App</h3>
+                        <p class="project-description">
+                            Productivity web application with drag-and-drop functionality, task categorization, and real-time updates.
+                        </p>
+                        <div class="project-tech">
+                            <span>JavaScript</span>
+                            <span>LocalStorage</span>
+                            <span>CSS Grid</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card" data-category="design">
+                    <div class="project-image">
+                        <img src="img/Healthcare Dashboard.png" alt="Healthcare Dashboard">
+                        <div class="project-overlay">
+                            <a href="#" class="view-project">View Details</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">UI/UX Design</span>
+                        <h3 class="project-title">Healthcare Dashboard</h3>
+                        <p class="project-description">
+                            Dashboard interface for healthcare analytics with data visualization and user-friendly navigation.
+                        </p>
+                        <div class="project-tech">
+                            <span>UI Design</span>
+                            <span>Data Viz</span>
+                            <span>Wireframing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card" data-category="responsive">
+                    <div class="project-image">
+                        <img src="img/Restaurant Website.png" alt="Restaurant Website">
+                        <div class="project-overlay">
+                            <a href="#" class="view-project">View Details</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Responsive</span>
+                        <h3 class="project-title">Restaurant Website</h3>
+                        <p class="project-description">
+                            Fully responsive restaurant website with online menu, reservation system, and interactive elements.
+                        </p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Riad Hasan</div>
+                <p class="footer-tagline">Creating digital experiences that make a difference</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                </div>
+                <p class="copyright">&copy; 2023 Riad Hasan. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
